@@ -23,7 +23,7 @@ header("Content-Type: text/html; charset=UTF-8");
   <p>
     The Turkish gold market has always played a vital role in both the economy and the lives of ordinary citizens. 
     From weddings to savings, gold is not just a decorative item but also a trusted investment option. 
-    Keeping track of <a href="https://goldpriceturkey.com/" target="_blank" rel="noopener noreferrer">gold prices in turkey</a> has become an essential task for investors, jewelers, and even households who want to safeguard their savings against inflation.
+    Keeping track of <a href="https://goldpriceturkey.com/" target="_blank" rel="noopener">gold prices in turkey</a> has become an essential task for investors, jewelers, and even households who want to safeguard their savings against inflation.
   </p>
 
   <h2>Why Gold is Important in Turkey</h2>
@@ -74,6 +74,8 @@ header("Content-Type: text/html; charset=UTF-8");
     Whether you are an investor or a household saver, staying informed about gold movements in Turkey is crucial. 
     Reliable online platforms allow you to keep an eye on price fluctuations, compare different karats, and plan your financial steps accordingly. 
     By combining cultural tradition with modern financial strategies, Turks continue to see gold as an enduring asset that protects wealth and ensures financial stability.
+    Almot we are here, but one thing which is <a href="https://vatcalculator-uae.com" target="_blank" rel="noopener">Tax Calculator UAE</a> must use if you want to calculate gold VAT.
   </p>
 </body>
 </html>
+
